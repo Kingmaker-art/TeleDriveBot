@@ -1,7 +1,7 @@
+# copyright 2023 © Xron Trix | https://github.com/Xrontrix10
 # copyright 2025 © | https://github.com/Kingmaker-art
 
-import logging, json
-# from uvloop import install
+import logging, json, asyncio
 from pyrogram.client import Client
 
 # Read the dictionary from the txt file
@@ -15,8 +15,6 @@ OWNER = credentials["USER_ID"]
 DUMP_ID = credentials["DUMP_ID"]
 
 logging.basicConfig(level=logging.INFO)
-
-install()
 
 # ensure event loop exists before using Pyrogram
 try:
