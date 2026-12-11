@@ -3,6 +3,8 @@
 
 import logging, json, asyncio
 from pyrogram.client import Client
+from pyrogram import utils
+utils.MIN_CHANNEL_ID = -1009999999999  # allow newer channel IDs
 
 # Read the credentials file
 with open("/content/TeleDriveBot/credentials.json", "r") as file:
