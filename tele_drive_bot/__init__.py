@@ -4,7 +4,7 @@
 import logging, json, asyncio
 from pyrogram.client import Client
 
-# Read the dictionary from the txt file
+# Read the credentials file
 with open("/content/TeleDriveBot/credentials.json", "r") as file:
     credentials = json.loads(file.read())
 
